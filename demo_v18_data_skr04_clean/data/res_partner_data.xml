@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="partner_de_1" model="res.partner">
+        <field name="name">Müller GmbH</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE204332189</field>
+        <field name="street">Hauptstraße 15</field>
+        <field name="city">München</field>
+        <field name="zip">80331</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_2" model="res.partner">
+        <field name="name">Schmidt und Partner KG</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE296001339</field>
+        <field name="street">Berliner Allee 42</field>
+        <field name="city">Hamburg</field>
+        <field name="zip">20095</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_3" model="res.partner">
+        <field name="name">Weber Electronics GmbH</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE990838637</field>
+        <field name="street">Industrieweg 8</field>
+        <field name="city">Stuttgart</field>
+        <field name="zip">70173</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_4" model="res.partner">
+        <field name="name">Fischer Logistik AG</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE894026543</field>
+        <field name="street">Logistikstraße 25</field>
+        <field name="city">Köln</field>
+        <field name="zip">50667</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_5" model="res.partner">
+        <field name="name">Bauer Maschinenbau GmbH</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE335116150</field>
+        <field name="street">Maschinenplatz 12</field>
+        <field name="city">Düsseldorf</field>
+        <field name="zip">40213</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_6" model="res.partner">
+        <field name="name">Hoffmann Software Solutions</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE694078164</field>
+        <field name="street">Softwarepark 7</field>
+        <field name="city">Frankfurt am Main</field>
+        <field name="zip">60311</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_7" model="res.partner">
+        <field name="name">Klein Handel GmbH</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE284959318</field>
+        <field name="street">Handelsstraße 33</field>
+        <field name="city">Leipzig</field>
+        <field name="zip">04109</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_8" model="res.partner">
+        <field name="name">Groß Consulting AG</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE134131643</field>
+        <field name="street">Beratungsplatz 19</field>
+        <field name="city">Dresden</field>
+        <field name="zip">01067</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_9" model="res.partner">
+        <field name="name">Lang Transport GmbH</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE852553416</field>
+        <field name="street">Transportweg 44</field>
+        <field name="city">Hannover</field>
+        <field name="zip">30159</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_10" model="res.partner">
+        <field name="name">Kurz Marketing Solutions</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE383276486</field>
+        <field name="street">Werbestraße 11</field>
+        <field name="city">Nürnberg</field>
+        <field name="zip">90402</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_11" model="res.partner">
+        <field name="name">Stark Industries GmbH</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE450305643</field>
+        <field name="street">Industrieallee 66</field>
+        <field name="city">Bremen</field>
+        <field name="zip">28195</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_12" model="res.partner">
+        <field name="name">Reich Automotive AG</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE239537672</field>
+        <field name="street">Autostraße 88</field>
+        <field name="city">Wolfsburg</field>
+        <field name="zip">38440</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_13" model="res.partner">
+        <field name="name">Neu Technologies GmbH</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE342388496</field>
+        <field name="street">Technikweg 22</field>
+        <field name="city">Karlsruhe</field>
+        <field name="zip">76133</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_14" model="res.partner">
+        <field name="name">Alt Handwerks GmbH</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE796532876</field>
+        <field name="street">Handwerkerstraße 55</field>
+        <field name="city">Augsburg</field>
+        <field name="zip">86150</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_de_15" model="res.partner">
+        <field name="name">Jung Innovation Labs</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="vat">DE201226919</field>
+        <field name="street">Innovationspark 3</field>
+        <field name="city">Dortmund</field>
+        <field name="zip">44135</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+    </record>
+
+    <record id="partner_eu_1" model="res.partner">
+        <field name="name">Rossi Manufacturing SRL</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.it" />
+        <field name="vat">IT01046470371</field>
+        <field name="street">Via Roma 123</field>
+        <field name="city">Milano</field>
+        <field name="zip">20121</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_2" model="res.partner">
+        <field name="name">Dubois Electronics SARL</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.fr" />
+        <field name="vat">FR25434212130</field>
+        <field name="street">Rue de la Paix 45</field>
+        <field name="city">Paris</field>
+        <field name="zip">75001</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_3" model="res.partner">
+        <field name="name">van der Berg Logistics BV</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.nl" />
+        <field name="vat">NL387214896B01</field>
+        <field name="street">Hoofdstraat 78</field>
+        <field name="city">Amsterdam</field>
+        <field name="zip">1011</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_4" model="res.partner">
+        <field name="name">Janssen Industries NV</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.be" />
+        <field name="vat">BE3360711092</field>
+        <field name="street">Industrielaan 156</field>
+        <field name="city">Antwerpen</field>
+        <field name="zip">2000</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_5" model="res.partner">
+        <field name="name">González Trading SL</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.es" />
+        <field name="vat">ESB53789822</field>
+        <field name="street">Calle Mayor 89</field>
+        <field name="city">Madrid</field>
+        <field name="zip">28013</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_6" model="res.partner">
+        <field name="name">Kowalski Sp. z o.o.</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.pl" />
+        <field name="vat">PL6134332002</field>
+        <field name="street">ul. Warszawa 234</field>
+        <field name="city">Warszawa</field>
+        <field name="zip">00-001</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_7" model="res.partner">
+        <field name="name">Andersson AB</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.se" />
+        <field name="vat">SE379176936101</field>
+        <field name="street">Storgatan 67</field>
+        <field name="city">Stockholm</field>
+        <field name="zip">11122</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_8" model="res.partner">
+        <field name="name">Nielsen ApS</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.dk" />
+        <field name="vat">DK36995777</field>
+        <field name="street">Hovedgade 123</field>
+        <field name="city">København</field>
+        <field name="zip">1050</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_9" model="res.partner">
+        <field name="name">Silva Lda</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.pt" />
+        <field name="vat">PT970831722</field>
+        <field name="street">Rua Principal 456</field>
+        <field name="city">Lisboa</field>
+        <field name="zip">1000-001</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_10" model="res.partner">
+        <field name="name">Novák s.r.o.</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.cz" />
+        <field name="vat">CZ24819671</field>
+        <field name="street">Hlavní třída 789</field>
+        <field name="city">Praha</field>
+        <field name="zip">11000</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_11" model="res.partner">
+        <field name="name">Nagy Kft.</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.hu" />
+        <field name="vat">HU12345678</field>
+        <field name="street">Fő utca 321</field>
+        <field name="city">Budapest</field>
+        <field name="zip">1011</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_12" model="res.partner">
+        <field name="name">O'Connor Ltd</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.ie" />
+        <field name="vat">IE1234567T</field>
+        <field name="street">Main Street 654</field>
+        <field name="city">Dublin</field>
+        <field name="zip">D01</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_13" model="res.partner">
+        <field name="name">Virtanen Oy</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.fi" />
+        <field name="vat">FI20584306</field>
+        <field name="street">Päätie 987</field>
+        <field name="city">Helsinki</field>
+        <field name="zip">00100</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_14" model="res.partner">
+        <field name="name">Papandreou AE</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.gr" />
+        <field name="vat">094019245</field>
+        <field name="street">Kyria Odos 147</field>
+        <field name="city">Athens</field>
+        <field name="zip">10431</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_eu_15" model="res.partner">
+        <field name="name">Popović d.o.o.</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.hr" />
+        <field name="vat">HR01234567896</field>
+        <field name="street">Glavna ulica 258</field>
+        <field name="city">Zagreb</field>
+        <field name="zip">10000</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_eu_vat_id_partner_skr04" />
+    </record>
+
+    <record id="partner_third_1" model="res.partner">
+        <field name="name">Johnson Industries Inc.</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.us" />
+        <field name="street">5th Avenue 1234</field>
+        <field name="city">New York</field>
+        <field name="zip">10001</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_2" model="res.partner">
+        <field name="name">Smith and Associates Ltd</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.uk" />
+        <field name="street">Baker Street 221B</field>
+        <field name="city">London</field>
+        <field name="zip">NW1 6XE</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_3" model="res.partner">
+        <field name="name">Chen Electronics Co Ltd</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.cn" />
+        <field name="street">Zhongshan Road 567</field>
+        <field name="city">Shanghai</field>
+        <field name="zip">200000</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_4" model="res.partner">
+        <field name="name">Yamamoto Corporation</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.jp" />
+        <field name="street">Shibuya 3-4-5</field>
+        <field name="city">Tokyo</field>
+        <field name="zip">150-0002</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_5" model="res.partner">
+        <field name="name">Maple Industries Inc</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.ca" />
+        <field name="street">Queen Street 789</field>
+        <field name="city">Toronto</field>
+        <field name="zip">M5H 2N2</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_6" model="res.partner">
+        <field name="name">Koala Trading Pty Ltd</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.au" />
+        <field name="street">George Street 456</field>
+        <field name="city">Sydney</field>
+        <field name="zip">2000</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_7" model="res.partner">
+        <field name="name">Kim Corp Ltd</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.kr" />
+        <field name="street">Gangnam-gu 123</field>
+        <field name="city">Seoul</field>
+        <field name="zip">06292</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_8" model="res.partner">
+        <field name="name">Singh Enterprises Ltd</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.in" />
+        <field name="street">Connaught Place 789</field>
+        <field name="city">New Delhi</field>
+        <field name="zip">110001</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_9" model="res.partner">
+        <field name="name">Silva and Filho Ltda</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.br" />
+        <field name="street">Avenida Paulista 1234</field>
+        <field name="city">São Paulo</field>
+        <field name="zip">01310-100</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_10" model="res.partner">
+        <field name="name">García Industries SA</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.mx" />
+        <field name="street">Reforma 567</field>
+        <field name="city">Mexico City</field>
+        <field name="zip">06600</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_11" model="res.partner">
+        <field name="name">Alpine Trading AG</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.ch" />
+        <field name="street">Bahnhofstrasse 123</field>
+        <field name="city">Zürich</field>
+        <field name="zip">8001</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_12" model="res.partner">
+        <field name="name">Fjord Industries AS</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.no" />
+        <field name="street">Karl Johans gate 456</field>
+        <field name="city">Oslo</field>
+        <field name="zip">0162</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_13" model="res.partner">
+        <field name="name">Petrov Trading OOO</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.ru" />
+        <field name="street">Red Square 1</field>
+        <field name="city">Moscow</field>
+        <field name="zip">109012</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_14" model="res.partner">
+        <field name="name">Özdemir Ltd Şti</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.tr" />
+        <field name="street">İstiklal Caddesi 789</field>
+        <field name="city">Istanbul</field>
+        <field name="zip">34433</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+
+    <record id="partner_third_15" model="res.partner">
+        <field name="name">Al-Rashid Trading LLC</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.ae" />
+        <field name="street">Sheikh Zayed Road 234</field>
+        <field name="city">Dubai</field>
+        <field name="zip">00000</field>
+        <field name="supplier_rank">1</field>
+        <field name="customer_rank">1</field>
+        <field name="property_account_position_id"
+            ref="account.1_fiscal_position_non_eu_partner_skr04" />
+    </record>
+</odoo>

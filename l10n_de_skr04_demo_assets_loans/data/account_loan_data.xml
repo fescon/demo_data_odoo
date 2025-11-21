@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+
+    <record id="partner_deutsche_bank" model="res.partner">
+        <field name="name">Deutsche Bank AG</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="street">Taunusanlage 12</field>
+        <field name="city">Frankfurt am Main</field>
+        <field name="zip">60325</field>
+    </record>
+
+    <record id="partner_commerzbank" model="res.partner">
+        <field name="name">Commerzbank AG</field>
+        <field name="is_company">True</field>
+        <field name="country_id" ref="base.de" />
+        <field name="street">Kaiserplatz</field>
+        <field name="city">Frankfurt am Main</field>
+        <field name="zip">60311</field>
+    </record>
+
+    <record id="demo_loan_skr04_01" model="account.loan">
+        <field name="name">Investitionsdarlehen CNC-Maschine</field>
+        <field name="amount_borrowed">250000.00</field>
+        <field name="interest">6433.09</field>
+        <field name="start_date"
+            eval="(datetime.now() - relativedelta(months=24)).strftime('%Y-%m-02')" />
+        <field name="duration">120</field>
+        <field name="journal_id" ref="account.1_bank" />
+        <field name="long_term_account_id" ref="account.1_chart_skr04_3150" />
+        <field name="short_term_account_id" ref="account.1_chart_skr04_3410" />
+        <field name="expense_account_id" ref="account.1_chart_skr04_7320" />
+        <field name="state">draft</field>
+    </record>
+
+    <record id="demo_loan_skr04_02" model="account.loan">
+        <field name="name">Fahrzeugfinanzierung VW Passat</field>
+        <field name="amount_borrowed">45000.00</field>
+        <field name="interest">1434.78</field>
+        <field name="start_date"
+            eval="(datetime.now() - relativedelta(months=18)).strftime('%Y-%m-05')" />
+        <field name="duration">72</field>
+        <field name="journal_id" ref="account.1_bank" />
+        <field name="long_term_account_id" ref="account.1_chart_skr04_3160" />
+        <field name="short_term_account_id" ref="account.1_chart_skr04_3410" />
+        <field name="expense_account_id" ref="account.1_chart_skr04_7320" />
+        <field name="state">draft</field>
+    </record>
+
+    <record id="demo_loan_skr04_03" model="account.loan">
+        <field name="name">Kurzfristiger Betriebsmittelkredit</field>
+        <field name="amount_borrowed">50000.00</field>
+        <field name="interest">12778.54</field>
+        <field name="start_date"
+            eval="(datetime.now() - relativedelta(months=6)).strftime('%Y-%m-01')" />
+        <field name="duration">12</field>
+        <field name="journal_id" ref="account.1_bank" />
+        <field name="long_term_account_id" ref="account.1_chart_skr04_3160" />
+        <field name="short_term_account_id" ref="account.1_chart_skr04_3410" />
+        <field name="expense_account_id" ref="account.1_chart_skr04_7320" />
+        <field name="state">draft</field>
+    </record>
+
+    <record id="demo_loan_skr04_04" model="account.loan">
+        <field name="name">Darlehen an Mitarbeiter Max Mustermann</field>
+        <field name="amount_borrowed">5000.00</field>
+        <field name="interest">124.26</field>
+        <field name="start_date"
+            eval="(datetime.now() - relativedelta(months=4)).strftime('%Y-%m-01')" />
+        <field name="duration">24</field>
+        <field name="journal_id" ref="account.1_bank" />
+        <field name="long_term_account_id" ref="account.1_chart_skr04_1320" />
+        <field name="short_term_account_id" ref="account.1_chart_skr04_1320" />
+        <field name="expense_account_id" ref="account.1_chart_skr04_7100" />
+        <field name="state">draft</field>
+    </record>
+
+    <record id="demo_loan_skr04_05" model="account.loan">
+        <field name="name">IT-Ausstattung Leasingfinanzierung</field>
+        <field name="amount_borrowed">15800.00</field>
+        <field name="interest">1137.82</field>
+        <field name="start_date"
+            eval="(datetime.now() - relativedelta(months=6)).strftime('%Y-%m-01')" />
+        <field name="duration">36</field>
+        <field name="journal_id" ref="account.1_bank" />
+        <field name="long_term_account_id" ref="account.1_chart_skr04_3160" />
+        <field name="short_term_account_id" ref="account.1_chart_skr04_3410" />
+        <field name="expense_account_id" ref="account.1_chart_skr04_7320" />
+        <field name="state">draft</field>
+    </record>
+
+</odoo>
